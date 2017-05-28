@@ -1,7 +1,5 @@
 Welcome to the IstgFaxService wiki!
-[saeed]
-
--asd<br/>
+[saeedLink](#saeed)br/>
 
 -asd<br/>
 -asd<br/>
